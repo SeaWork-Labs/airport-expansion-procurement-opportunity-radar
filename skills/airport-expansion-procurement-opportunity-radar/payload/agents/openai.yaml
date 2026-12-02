@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "机场改扩建招投标采购机会雷达"
+display_name_en: "Airport Expansion Tender & Procurement Opportunity Radar"
+short_description: "发现机场改扩建工程招投标采购机会"
+description: "查询航站楼扩建改造、跑道场道扩建、机位增设、空管塔台更新、配套迁改及不停航施工公告；默认全国近30天第1页，分析最多5页样本。"
+default_prompt: "使用 $airport-expansion-procurement-opportunity-radar 查找机场改扩建招投标采购机会，按公告原文核验建设性质、标的类型、金额口径与关键时间。"
+examples_zh:
+  - "查全国近30天机场改扩建招投标采购公告，先看第1页。"
+  - "查航站楼扩建、跑道延长、机坪扩建与不停航施工项目，区分工程、设备与服务。"
+  - "分析近6个月机场改扩建公告的地区、建设性质和采购阶段分布，说明样本范围。"
+examples_en:
+  - "Find nationwide airport expansion and renovation tender notices from the past 30 days, starting with page one."
+  - "Find terminal expansion, runway extension, apron expansion and construction-during-operation projects, separating construction, equipment and services."
+  - "Analyze the regional, construction-nature and procurement-stage distribution of airport expansion notices over six months, stating the sample scope."
+interface:
+  display_name: "机场改扩建招投标采购机会雷达"
+  short_description: "发现机场改扩建工程招投标采购机会"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $airport-expansion-procurement-opportunity-radar 查找机场改扩建招投标采购机会。"
